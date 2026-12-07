@@ -1,0 +1,7 @@
+# Metadane macOS
+.DS_Store
+
+# Pliki tymczasowe i kopie edytorów
+*~
+*.swp
+*.swo
