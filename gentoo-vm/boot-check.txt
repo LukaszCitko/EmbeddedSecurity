@@ -1,0 +1,3 @@
+6.18.65-gentoo
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/vda2 ext4   rw,relatime

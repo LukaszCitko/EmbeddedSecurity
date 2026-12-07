@@ -1,0 +1,8 @@
+[Match]
+Name=enp0s1
+
+[Network]
+DHCP=ipv4
+
+[DHCPv4]
+ClientIdentifier=mac
